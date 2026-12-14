@@ -1,0 +1,24 @@
+
+# Maven build output
+target/
+
+# Allure downloaded binaries and generated reports
+.allure/
+allure-results/
+allure-report/
+
+# Logs
+*.log
+logs/
+
+# IDE temporary files
+.metadata/
+.settings/org.eclipse.core.resources.prefs
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Secrets and local environment files
+.env
+.env.*

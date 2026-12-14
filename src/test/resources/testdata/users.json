@@ -1,0 +1,17 @@
+
+{
+  "validUser": {
+    "name": "Atlas QA User",
+    "username": "atlasqa",
+    "email": "atlas.qa@example.com",
+    "phone": "123-456-7890",
+    "website": "atlasqa.example.com"
+  },
+  "secondUser": {
+    "name": "Automation Engineer",
+    "username": "automationqa",
+    "email": "automation.qa@example.com",
+    "phone": "987-654-3210",
+    "website": "automationqa.example.com"
+  }
+}

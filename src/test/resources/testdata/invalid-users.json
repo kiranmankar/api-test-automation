@@ -1,0 +1,14 @@
+
+{
+  "missingName": {
+    "username": "invaliduser",
+    "email": "invalid@example.com"
+  },
+  "invalidEmail": {
+    "name": "Invalid Email User",
+    "username": "invalidemail",
+    "email": "not-a-valid-email"
+  },
+  "emptyPayload": {},
+  "nullPayload": null
+}
